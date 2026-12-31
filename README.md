@@ -1,5 +1,5 @@
-![Photo Relay](file_00000000108892108d732e2d118eaec0.png)
-Photo Relay 1.1.0
+![PicEditor](file_00000000108892108d732e2d118eaec0.png)
+PicEditor 1.1.0
 
 • Offline AI Background Removal
 
