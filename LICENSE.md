@@ -2,7 +2,7 @@ Proprietary Software License
 
 Copyright © 2026 JafariTech. All rights reserved.
 
-Photo Relay is proprietary, closed-source software.
+PicEditor is proprietary, closed-source software.
 
 Users are permitted to download, install, and use official releases of the application.
 
